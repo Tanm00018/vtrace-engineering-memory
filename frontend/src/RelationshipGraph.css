@@ -1,0 +1,24 @@
+.relationship-graph-panel {
+  margin-bottom: 20px; overflow: hidden;
+  border: 1px solid var(--border, #29333f);
+  border-radius: 12px; background: var(--panel, #111820);
+}
+.relationship-graph-heading {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border, #29333f);
+}
+.relationship-graph-heading h3 { margin: 0 0 6px; font-size: 15px; }
+.relationship-graph-heading p, .relationship-graph-empty {
+  margin: 0; color: var(--muted, #98a6b5); font-size: 12px;
+}
+.relationship-graph-empty { padding: 24px 20px; }
+.relationship-graph-canvas { height: 520px; background: #0c1219; }
+.relationship-graph-canvas .react-flow__controls button {
+  background: #17212b; color: #e7edf5; border-color: #344250;
+}
+.relationship-graph-canvas .react-flow__controls button:hover {
+  background: #263646;
+}
+@media (max-width: 700px) {
+  .relationship-graph-canvas { height: 420px; }
+}
